@@ -101,7 +101,7 @@ export const Home: React.FC = () => {
       <section className="border-b border-white/5">
         <div className="grid grid-cols-2 lg:grid-cols-4">
           {[
-            { label: 'PROJETOS ATIVOS', value: 124, unit: 'UN' },
+            { label: 'PROJETOS ATIVOS', value: 169, unit: 'UN' },
             { label: 'ÁREA DE ATUAÇÃO', value: 8, unit: 'EST' },
             { label: 'CONFORMIDADE', value: 100, unit: '%' },
             { label: 'EXPERIÊNCIA', value: 15, unit: 'ANOS' },
